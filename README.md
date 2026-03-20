@@ -1,14 +1,18 @@
 # 📚 Semantic Book Recommendation System
 
-> AI-powered book recommendation system using **semantic search, embeddings, and emotion-based filtering**
+> AI-powered recommendation system using semantic search, embeddings, and emotion-based filtering.
 
 ---
 
 ## 🎯 Overview
 
-Built a context-aware recommendation system that understands the **meaning of user queries** instead of relying on keyword matching.
+This project builds a context-aware recommendation system that understands the **meaning of user queries** instead of relying on keyword matching.
 
-Uses **transformer-based embeddings + vector similarity search** to deliver highly relevant results.
+---
+
+## 🚀 Demo
+
+🔗 View Project: https://github.com/pawani01/semantic_book_recommendation
 
 ---
 
@@ -31,55 +35,40 @@ Uses **transformer-based embeddings + vector similarity search** to deliver high
 ---
 
 ## 🧠 How It Works
-
-
 User Query
    ↓
-Text → Embeddings (Hugging Face)
+Text → Embeddings
    ↓
-Stored in ChromaDB (Vector DB)
+Vector Storage (ChromaDB)
    ↓
-Similarity Search (Cosine Distance)
+Similarity Search
    ↓
-Emotion Filter Applied
+Emotion Filter
    ↓
-Results displayed via Gradio UI
+Results via UI
 
-
-
-## 📊 Dataset
-
-* 7,000+ books
-* Converted into vector embeddings
-* Optimized for similarity search
 
 ---
 
-## 🚀 Run Locally
+## 📊 Dataset
+* 7,000+ books dataset
+* Converted into vector embeddings
+
+---
+
+## 🛠️ Run Locally
 git clone https://github.com/pawani01/semantic_book_recommendation.git
 cd semantic_book_recommendation
 pip install -r requirements.txt
 python app.py
-
-
-
----
-## 📈 Key Improvements
-
-| Traditional Systems  | This Project             |
-| -------------------- | ------------------------ |
-| Keyword-based search | Semantic understanding   |
-| Low relevance        | High contextual accuracy |
-| Static filtering     | Emotion-based filtering  |
 
 ---
 
 ## 🔮 Future Improvements
 
 * Personalized recommendations
-* Cloud deployment (AWS/GCP)
+* Cloud deployment
 * Hybrid recommendation system
-* Improved UI with React
 
 ---
 
@@ -87,5 +76,5 @@ python app.py
 
 **Pawani Yadav**
 
-* 🔗 LinkedIn: https://linkedin.com/in/pawani-yadav-b44309279
-* 💻 GitHub: https://github.com/pawani01
+* LinkedIn: https://linkedin.com/in/pawani-yadav-b44309279
+* GitHub: https://github.com/pawani01
